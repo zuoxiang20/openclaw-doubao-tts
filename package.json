@@ -1,15 +1,50 @@
 {
-  "name": "@local/doubao-tts",
+  "name": "openclaw-doubao-tts",
   "version": "1.0.0",
-  "description": "Volcengine Doubao SEED TTS 3.0 — speech provider + voice list / design / clone tools for OpenClaw.",
+  "description": "Volcengine Doubao SEED TTS 3.0 speech provider plugin for OpenClaw — voice list, voice design and voice cloning tools.",
   "type": "module",
   "license": "MIT",
   "openclaw": {
-    "extensions": ["./dist/index.js"],
-    "runtimeExtensions": ["./dist/index.js"],
-    "compat": { "pluginApi": ">=2026.12.21" },
-    "install": { "minHostVersion": ">=2026.12.21" },
-    "build": { "bundledDist": true }
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "runtimeExtensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.21"
+    },
+    "install": {
+      "minHostVersion": ">=2026.12.21"
+    },
+    "build": {
+      "bundledDist": true
+    }
   },
-  "files": ["dist/**", "openclaw.plugin.json", "README.md"]
+  "files": [
+    "dist/**",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "tts",
+    "doubao",
+    "volcengine",
+    "speech",
+    "voice-cloning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zuoxiang20/openclaw-doubao-tts.git"
+  },
+  "homepage": "https://github.com/zuoxiang20/openclaw-doubao-tts",
+  "bugs": {
+    "url": "https://github.com/zuoxiang20/openclaw-doubao-tts/issues"
+  },
+  "author": "zuoxiang20",
+  "publishConfig": {
+    "access": "public"
+  }
 }
