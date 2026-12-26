@@ -1,0 +1,53 @@
+{
+  "id": "doubao-tts",
+  "name": "Doubao SEED TTS 3.0",
+  "description": "Volcengine (Doubao) SEED TTS 3.0 speech provider with voice list, voice design and voice cloning tools.",
+  "categories": ["voice"],
+  "activation": { "onStartup": false },
+  "enabledByDefault": true,
+  "setup": {
+    "providers": [
+      {
+        "id": "doubao-tts",
+        "envVars": ["DOUBAO_TTS_API_KEY", "VOLCENGINE_TTS_API_KEY"]
+      }
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "title": "Doubao Speech API Key",
+        "description": "豆包语音控制台的 API Key（console.volcengine.com/speech/new/setting/apikeys）。也可用 DOUBAO_TTS_API_KEY 或 VOLCENGINE_TTS_API_KEY 环境变量。",
+        "sensitive": true
+      },
+      "baseUrl": {
+        "type": "string",
+        "title": "Base URL",
+        "description": "默认 https://voice.cn-beijing.volces.com/api/v3"
+      },
+      "voice": {
+        "type": "string",
+        "title": "Default voice_id",
+        "description": "默认音色，如 multi_female_tuanzi_v3_uranus_bigtts"
+      },
+      "modelId": {
+        "type": "string",
+        "title": "Model ID",
+        "description": "默认 doubao-seed-tts-3.0"
+      }
+    }
+  },
+  "contracts": {
+    "speechProviders": ["doubao-tts", "doubao3"],
+    "tools": [
+      "doubao_tts_voices",
+      "doubao_tts_speak",
+      "doubao_tts_design",
+      "doubao_tts_clone",
+      "doubao_tts_voice_status"
+    ]
+  }
+}
